@@ -1,0 +1,1 @@
+Blocipedia is similar to Wikipedia, in that users are able to create and edit public wikis. The application was built with CRUD capabilities, meaning wikipedia pages can be created, edited, deleted and updated. This was built using Ruby on Rails. 
